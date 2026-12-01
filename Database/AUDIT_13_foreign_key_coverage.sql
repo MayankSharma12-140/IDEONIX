@@ -1,0 +1,37 @@
+
+USE ideonix;
+
+-- 1. List all foreign key relationships
+SELECT
+    TABLE_NAME,
+    COLUMN_NAME,
+    CONSTRAINT_NAME,
+    REFERENCED_TABLE_NAME,
+    REFERENCED_COLUMN_NAME
+FROM information_schema.KEY_COLUMN_USAGE
+WHERE TABLE_SCHEMA = 'ideonix'
+  AND REFERENCED_TABLE_NAME IS NOT NULL
+ORDER BY TABLE_NAME, CONSTRAINT_NAME;
+
+-- 2. Count foreign keys per table
+SELECT
+    TABLE_NAME,
+    COUNT(*) AS total_foreign_keys
+FROM information_schema.KEY_COLUMN_USAGE
+WHERE TABLE_SCHEMA = 'ideonix'
+  AND REFERENCED_TABLE_NAME IS NOT NULL
+GROUP BY TABLE_NAME
+ORDER BY total_foreign_keys DESC, TABLE_NAME;
+
+-- 3. Identify tables without foreign keys
+SELECT
+    t.TABLE_NAME
+FROM information_schema.TABLES t
+LEFT JOIN information_schema.KEY_COLUMN_USAGE k
+    ON t.TABLE_SCHEMA = k.TABLE_SCHEMA
+    AND t.TABLE_NAME = k.TABLE_NAME
+    AND k.REFERENCED_TABLE_NAME IS NOT NULL
+WHERE t.TABLE_SCHEMA = 'ideonix'
+  AND t.TABLE_TYPE = 'BASE TABLE'
+  AND k.TABLE_NAME IS NULL
+ORDER BY t.TABLE_NAME;

@@ -25,3 +25,9 @@ CREATE TABLE IF NOT EXISTS user_preferences (
         REFERENCES users(user_id)
         ON DELETE CASCADE
 );
+
+USE ideonix;
+
+DESCRIBE user_preferences;
+
+SHOW TABLES LIKE 'user_preferences';
