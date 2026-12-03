@@ -8,12 +8,14 @@ import rateLimit from "express-rate-limit";
 import healthRoutes from "./src/routes/healthRoutes.js";
 import notFound from "./src/middleware/notFound.js";
 import errorHandler from "./src/middleware/errorHandler.js";
+import personRoutes from "./src/routes/personRoutes.js";
 
 const app = express();
 
 app.disable("x-powered-by");
 
 app.use(helmet());
+
 
 app.use(
     cors({
@@ -44,6 +46,8 @@ const apiLimiter = rateLimit({
 app.use("/api", apiLimiter);
 
 app.use(`/api/${process.env.API_VERSION || "v1"}/health`, healthRoutes);
+app.use("/api/health", healthRoutes);
+app.use(`/api/${process.env.API_VERSION || "v1"}/persons`, personRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
