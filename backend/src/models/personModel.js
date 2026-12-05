@@ -100,3 +100,13 @@ export const updatePerson = async (personId, personData) => {
 
     return result.affectedRows;
 };
+
+
+export const deactivatePerson = async (personId) => {
+    const result = await executeQuery(
+        `UPDATE persons SET is_active = FALSE WHERE person_id = ?`,
+        [personId]
+    );
+
+    return result.affectedRows;
+};

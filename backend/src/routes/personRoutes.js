@@ -6,7 +6,8 @@ import {
     getPersons,
     getPerson,
     getPersonBySlug,
-    editPerson
+    editPerson,
+    deletePerson,
 } from "../controllers/personController.js";
 
 const router = express.Router();
@@ -20,5 +21,9 @@ router.get("/slug/:slug", getPersonBySlug);
 router.get("/:id", getPerson);
 
 router.put("/:id", editPerson);
+
+router.patch("/:id", editPerson);
+
+router.delete("/:id", deletePerson);
 
 export default router;

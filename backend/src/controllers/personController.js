@@ -4,7 +4,8 @@ import {
     findPersonById,
     findPersonBySlug,
     getAllPersons,
-    updatePerson
+    updatePerson,
+    deactivatePerson
 } from "../models/personModel.js";
 
 export const addPerson = async (req, res, next) => {
@@ -71,7 +72,7 @@ export const getPerson = async (req, res, next) => {
     try {
         const person = await findPersonById(req.params.id);
 
-        if (!person) {
+        if (!person || !person.is_active) {
             return res.status(404).json({
                 success: false,
                 message: "Person not found"
@@ -91,7 +92,7 @@ export const getPersonBySlug = async (req, res, next) => {
     try {
         const person = await findPersonBySlug(req.params.slug);
 
-        if (!person) {
+        if (!person || !person.is_active) {
             return res.status(404).json({
                 success: false,
                 message: "Person not found"
@@ -113,7 +114,7 @@ export const editPerson = async (req, res, next) => {
 
         const existingPerson = await findPersonById(personId);
 
-        if (!existingPerson) {
+        if (!existingPerson || !existingPerson.is_active) {
             return res.status(404).json({
                 success: false,
                 message: "Person not found"
@@ -139,7 +140,10 @@ export const editPerson = async (req, res, next) => {
 
         const slugOwner = await findPersonBySlug(updatedData.slug);
 
-        if (slugOwner && slugOwner.person_id !== existingPerson.person_id) {
+        if (
+            slugOwner &&
+            slugOwner.person_id !== existingPerson.person_id
+        ) {
             return res.status(409).json({
                 success: false,
                 message: "This slug is already being used"
@@ -159,4 +163,32 @@ export const editPerson = async (req, res, next) => {
         next(error);
     }
 };
-  
+
+export const deletePerson = async (req, res, next) => {
+    try {
+        const personId = req.params.id;
+
+        const existingPerson = await findPersonById(personId);
+
+        if (!existingPerson || !existingPerson.is_active) {
+            return res.status(404).json({
+                success: false,
+                message: "Person not found or already deactivated"
+            });
+        }
+
+        await deactivatePerson(personId);
+
+        return res.status(200).json({
+            success: true,
+            message: "Person profile deactivated successfully",
+            data: {
+                person_id: existingPerson.person_id,
+                full_name: existingPerson.full_name,
+                is_active: false
+            }
+        });
+    } catch (error) {
+        next(error);
+    }
+};
