@@ -9,6 +9,8 @@ import healthRoutes from "./src/routes/healthRoutes.js";
 import notFound from "./src/middleware/notFound.js";
 import errorHandler from "./src/middleware/errorHandler.js";
 import personRoutes from "./src/routes/personRoutes.js";
+import sourceRoutes from "./src/routes/sourceRoutes.js";
+import contentRoutes from "./src/routes/contentRoutes.js";
 
 const app = express();
 
@@ -48,6 +50,8 @@ app.use("/api", apiLimiter);
 app.use(`/api/${process.env.API_VERSION || "v1"}/health`, healthRoutes);
 app.use("/api/health", healthRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/persons`, personRoutes);
+app.use(`/api/${process.env.API_VERSION || "v1"}/sources`, sourceRoutes);
+app.use(`/api/${process.env.API_VERSION || "v1"}/contents`, contentRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
