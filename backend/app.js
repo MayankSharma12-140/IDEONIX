@@ -13,6 +13,7 @@ import sourceRoutes from "./src/routes/sourceRoutes.js";
 import contentRoutes from "./src/routes/contentRoutes.js";
 import ideaRoutes from "./src/routes/ideaRoutes.js";
 import topicRoutes from "./src/routes/topicRoutes.js";
+import tagRoutes from "./src/routes/tagRoutes.js";
 
 const app = express();
 
@@ -56,6 +57,8 @@ app.use(`/api/${process.env.API_VERSION || "v1"}/sources`, sourceRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/contents`, contentRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/ideas`, ideaRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/topics`, topicRoutes);
+app.use(`/api/${process.env.API_VERSION || "v1"}/tags`, tagRoutes);
+
 
 app.use(notFound);
 app.use(errorHandler);
