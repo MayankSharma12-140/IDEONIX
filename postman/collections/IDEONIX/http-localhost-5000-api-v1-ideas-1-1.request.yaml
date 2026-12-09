@@ -1,0 +1,36 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/ideas/1
+url: http://localhost:5000/api/v1/ideas/1
+method: PUT
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \    \"content_id\": 3,\r
+
+    \    \"idea_title\": \"Discipline Creates Long-Term Success\",\r
+
+    \    \"idea_text\": \"Discipline, consistency and patience are essential for achieving long-term success.\",\r
+
+    \    \"explanation\": \"Long-term achievements require continuous effort, self-control and dedication.\",\r
+
+    \    \"category\": \"Personal Growth\",\r
+
+    \    \"keywords\": [\r
+
+    \        \"discipline\",\r
+
+    \        \"consistency\",\r
+
+    \        \"dedication\",\r
+
+    \        \"growth\"\r
+
+    \    ],\r
+
+    \    \"confidence_score\": 98.00\r
+
+    }\r\n"
+order: 28000

@@ -1,0 +1,14 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/contents/1
+url: http://localhost:5000/api/v1/contents/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"content_title\": \"Lionel Messi - PATCH Updated\",\r
+
+    \    \"language\": \"Spanish\"\r
+
+    }"
+order: 22000

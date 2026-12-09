@@ -1,0 +1,30 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/contents
+url: http://localhost:5000/api/v1/contents
+method: POST
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \    \"source_id\": 1,\r
+
+    \    \"content_title\": \"Lionel Messi Interview Transcript\",\r
+
+    \    \"content_type\": \"interview\",\r
+
+    \    \"description\": \"Test content record for Lionel Messi interview.\",\r
+
+    \    \"transcript\": \"This is a sample transcript for testing the IDEONIX content management API.\",\r
+
+    \    \"language\": \"English\",\r
+
+    \    \"duration_seconds\": 600,\r
+
+    \    \"thumbnail_url\": \"https://example.com/messi-thumbnail.jpg\",\r
+
+    \    \"published_at\": \"2025-02-10 12:00:00\"\r
+
+    }\r\n"
+order: 18000

@@ -1,0 +1,8 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/topics/1/ideas
+url: http://localhost:5000/api/v1/topics/1/ideas
+method: POST
+body:
+  type: json
+  content: "{\r\n    \"idea_id\": 3\r\n}"
+order: 39000

@@ -1,0 +1,5 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/bookmarks/2/1
+url: http://localhost:5000/api/v1/bookmarks/2/1
+method: GET
+order: 57000

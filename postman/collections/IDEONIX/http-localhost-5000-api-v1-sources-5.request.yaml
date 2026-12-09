@@ -1,0 +1,14 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/sources
+url: http://localhost:5000/api/v1/sources
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"person_id\": 2,\r
+
+    \    \"source_type\": \"interview\"\r
+
+    }"
+order: 17000

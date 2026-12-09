@@ -1,0 +1,5 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/tags/1
+url: http://localhost:5000/api/v1/tags/1
+method: DELETE
+order: 52000

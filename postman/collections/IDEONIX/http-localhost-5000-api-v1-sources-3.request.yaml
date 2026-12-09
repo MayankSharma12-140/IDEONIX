@@ -1,0 +1,20 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/sources
+url: http://localhost:5000/api/v1/sources
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"person_id\": 99999,\r
+
+    \    \"source_type\": \"interview\",\r
+
+    \    \"title\": \"Invalid Person Test\",\r
+
+    \    \"source_url\": \"https://example.com/invalid-person\",\r
+
+    \    \"publisher\": \"IDEONIX Test\"\r
+
+    }"
+order: 15000

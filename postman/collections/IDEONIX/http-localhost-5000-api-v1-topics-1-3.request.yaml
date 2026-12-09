@@ -1,0 +1,16 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/topics/1
+url: http://localhost:5000/api/v1/topics/1
+method: PATCH
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \    \"topic_name\": \"Personal Development and Success\",\r
+
+    \    \"description\": \"Insights about discipline, motivation, consistency and achieving personal goals.\"\r
+
+    }\r\n"
+order: 37000

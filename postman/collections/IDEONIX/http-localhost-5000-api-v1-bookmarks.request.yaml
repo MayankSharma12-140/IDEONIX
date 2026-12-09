@@ -1,0 +1,14 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/bookmarks
+url: http://localhost:5000/api/v1/bookmarks
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"user_id\": 1,\r
+
+    \    \"idea_id\": 2\r
+
+    }"
+order: 53000

@@ -1,0 +1,5 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/unknown
+url: http://localhost:5000/api/v1/persons/slug/cristiano-ronaldo
+method: GET
+order: 1000

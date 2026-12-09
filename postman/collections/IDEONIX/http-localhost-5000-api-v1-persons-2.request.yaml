@@ -1,0 +1,18 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/persons
+url: http://localhost:5000/api/v1/persons
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"full_name\": \"Lionel Messi\",\r
+
+    \    \"slug\": \"lionel-messi\",\r
+
+    \    \"profession\": \"Professional Footballer\",\r
+
+    \    \"bio\": \"Argentine professional footballer.\"\r
+
+    }"
+order: 8000

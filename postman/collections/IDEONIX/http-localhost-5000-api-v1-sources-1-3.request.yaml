@@ -1,0 +1,14 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/sources/1
+url: http://localhost:5000/api/v1/sources/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Lionel Messi - PATCH Updated\",\r
+
+    \    \"publisher\": \"IDEONIX Official\"\r
+
+    }"
+order: 14000

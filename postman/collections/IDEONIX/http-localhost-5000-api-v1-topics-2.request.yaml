@@ -1,0 +1,5 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/topics
+url: http://localhost:5000/api/v1/topics
+method: GET
+order: 33000

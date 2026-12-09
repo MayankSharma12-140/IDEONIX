@@ -1,0 +1,5 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/topics/1/ideas/3
+url: http://localhost:5000/api/v1/topics/1/ideas/3
+method: DELETE
+order: 41000

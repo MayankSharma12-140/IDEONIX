@@ -1,0 +1,24 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/contents
+url: http://localhost:5000/api/v1/contents
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"source_id\": 1,\r
+
+    \    \"content_title\": \"Lionel Messi Interview - Ideas Test\",\r
+
+    \    \"content_type\": \"interview\",\r
+
+    \    \"description\": \"Interview transcript for testing the IDEONIX Ideas API.\",\r
+
+    \    \"transcript\": \"Success requires consistency, discipline, patience and continuous improvement.\",\r
+
+    \    \"language\": \"English\",\r
+
+    \    \"duration_seconds\": 300\r
+
+    }"
+order: 26000

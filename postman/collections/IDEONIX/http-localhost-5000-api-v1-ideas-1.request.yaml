@@ -1,0 +1,36 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/ideas
+url: http://localhost:5000/api/v1/ideas
+method: POST
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \    \"content_id\": 3,\r
+
+    \    \"idea_title\": \"Consistency Leads to Success\",\r
+
+    \    \"idea_text\": \"Success requires consistency, discipline, patience and continuous improvement.\",\r
+
+    \    \"explanation\": \"Consistent effort and discipline help individuals achieve long-term goals.\",\r
+
+    \    \"category\": \"Personal Development\",\r
+
+    \    \"keywords\": [\r
+
+    \        \"consistency\",\r
+
+    \        \"discipline\",\r
+
+    \        \"patience\",\r
+
+    \        \"success\"\r
+
+    \    ],\r
+
+    \    \"confidence_score\": 95.50\r
+
+    }\r\n"
+order: 27000

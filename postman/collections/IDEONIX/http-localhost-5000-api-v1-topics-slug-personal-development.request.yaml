@@ -1,0 +1,5 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/topics/slug/personal-development
+url: http://localhost:5000/api/v1/topics/slug/personal-development
+method: GET
+order: 35000

@@ -1,0 +1,12 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/persons/1
+url: http://localhost:5000/api/v1/persons/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"bio\": \"Updated using the PATCH API.\"\r
+
+    }"
+order: 6000

@@ -1,0 +1,12 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/tags
+url: http://localhost:5000/api/v1/tags
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"tag_name\": \"Discipline\"\r
+
+    }"
+order: 46000

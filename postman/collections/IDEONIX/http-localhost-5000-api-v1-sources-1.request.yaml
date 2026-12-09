@@ -1,0 +1,22 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/sources
+url: http://localhost:5000/api/v1/sources
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"person_id\": 2,\r
+
+    \    \"source_type\": \"interview\",\r
+
+    \    \"title\": \"Lionel Messi Interview - Test Record\",\r
+
+    \    \"source_url\": \"https://example.com/lionel-messi-interview\",\r
+
+    \    \"publisher\": \"IDEONIX Test\",\r
+
+    \    \"published_at\": \"2025-01-15 10:00:00\"\r
+
+    }"
+order: 9000

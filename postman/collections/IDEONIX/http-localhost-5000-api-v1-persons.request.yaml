@@ -1,0 +1,20 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/persons
+url: http://localhost:5000/api/v1/persons
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"full_name\": \"Cristiano Ronaldo\",\r
+
+    \  \"slug\": \"cristiano-ronaldo\",\r
+
+    \  \"profession\": \"Professional Footballer\",\r
+
+    \  \"bio\": \"Portuguese professional footballer.\",\r
+
+    \  \"profile_image_url\": \"https://example.com/ronaldo.jpg\"\r
+
+    }"
+order: 3000

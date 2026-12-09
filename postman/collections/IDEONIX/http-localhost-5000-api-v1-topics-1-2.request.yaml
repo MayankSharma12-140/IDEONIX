@@ -1,0 +1,18 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/topics/1
+url: http://localhost:5000/api/v1/topics/1
+method: PUT
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \    \"topic_name\": \"Personal Growth and Development\",\r
+
+    \    \"slug\": \"personal-growth-development\",\r
+
+    \    \"description\": \"A collection of insights about self-improvement, discipline, consistency, productivity and long-term personal growth.\"\r
+
+    }\r\n"
+order: 36000
