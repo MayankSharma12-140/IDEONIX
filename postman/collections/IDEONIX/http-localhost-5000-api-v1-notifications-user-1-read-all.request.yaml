@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/notifications/user/1/read-all
+description: ""
+url: http://localhost:5000/api/v1/notifications/user/1/read-all
+method: PATCH
+body:
+  type: json
+  content: ""
+order: 86000

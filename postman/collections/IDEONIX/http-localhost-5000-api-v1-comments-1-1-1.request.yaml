@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/comments/1/1
+description: ""
+url: http://localhost:5000/api/v1/comments/1/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"comment_text\": \"Discipline creates long-term success.\"\r
+
+    }"
+order: 78000

@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/reports
+description: ""
+url: http://localhost:5000/api/v1/reports
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"reporter_id\": 1,\r
+
+    \    \"reported_type\": \"idea\",\r
+
+    \    \"reported_id\": 2,\r
+
+    \    \"reason\": \"Inaccurate information\",\r
+
+    \    \"description\": \"This idea contains information that needs to be reviewed.\"\r
+
+    }"
+order: 89000

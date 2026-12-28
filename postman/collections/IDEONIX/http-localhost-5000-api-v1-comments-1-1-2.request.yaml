@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/comments/1/1
+description: ""
+url: http://localhost:5000/api/v1/comments/1/1
+method: DELETE
+order: 79000
