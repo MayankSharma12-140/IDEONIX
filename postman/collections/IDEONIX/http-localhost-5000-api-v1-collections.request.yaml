@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/collections
+description: ""
+url: http://localhost:5000/api/v1/collections
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"user_id\": 1,\r
+
+    \    \"collection_name\": \"My Favourite Ideas\",\r
+
+    \    \"description\": \"A collection of my favourite ideas.\",\r
+
+    \    \"is_public\": false\r
+
+    }"
+order: 62000

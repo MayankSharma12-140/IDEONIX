@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/collections/1/1
+description: ""
+url: http://localhost:5000/api/v1/collections/1/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"collection_name\": \"My Favourite Ideas Updated\",\r
+
+    \    \"description\": \"Updated collection description.\",\r
+
+    \    \"is_public\": true\r
+
+    }"
+order: 65000

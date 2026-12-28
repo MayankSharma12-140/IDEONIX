@@ -1,0 +1,13 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/collections/1/1
+description: ""
+url: http://localhost:5000/api/v1/collections/1/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"description\": \"Only the description has been changed.\"\r
+
+    }"
+order: 66000
