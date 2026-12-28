@@ -16,6 +16,7 @@ import topicRoutes from "./src/routes/topicRoutes.js";
 import tagRoutes from "./src/routes/tagRoutes.js";
 import bookmarkRoutes from "./src/routes/bookmarkRoutes.js";
 import collectionRoutes from "./src/routes/collectionRoutes.js";
+import commentRoutes from "./src/routes/commentRoutes.js";
 
 const app = express();
 
@@ -62,6 +63,7 @@ app.use(`/api/${process.env.API_VERSION || "v1"}/topics`, topicRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/tags`, tagRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/bookmarks`, bookmarkRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/collections`, collectionRoutes);
+app.use(`/api/${process.env.API_VERSION || "v1"}/comments`, commentRoutes);
 
 
 app.use(notFound);
