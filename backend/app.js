@@ -19,6 +19,7 @@ import collectionRoutes from "./src/routes/collectionRoutes.js";
 import commentRoutes from "./src/routes/commentRoutes.js";
 import notificationRoutes from "./src/routes/notificationRoutes.js";
 import reportRoutes from "./src/routes/reportRoutes.js";
+import processingJobRoutes from "./src/routes/processingJobRoutes.js";
 
 const app = express();
 
@@ -68,6 +69,7 @@ app.use(`/api/${process.env.API_VERSION || "v1"}/collections`, collectionRoutes)
 app.use(`/api/${process.env.API_VERSION || "v1"}/comments`, commentRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/notifications`, notificationRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/reports`, reportRoutes);
+app.use(`/api/${process.env.API_VERSION || "v1"}/processing-jobs`, processingJobRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
