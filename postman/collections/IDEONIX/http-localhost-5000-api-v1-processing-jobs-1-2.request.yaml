@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/processing-jobs/1
+description: ""
+url: http://localhost:5000/api/v1/processing-jobs/1
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"status\": \"processing\",\r
+
+    \    \"started_at\": \"timestamp\",\r
+
+    \    \"completed_at\": null\r
+
+    }"
+order: 105000

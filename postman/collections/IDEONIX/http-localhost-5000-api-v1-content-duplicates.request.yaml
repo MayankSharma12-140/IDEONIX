@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-duplicates
+description: ""
+url: http://localhost:5000/api/v1/content-duplicates
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"content_id_1\": 2,\r
+
+    \  \"content_id_2\": 3,\r
+
+    \  \"similarity_score\": 0.85,\r
+
+    \  \"detection_method\": \"AI similarity detection\",\r
+
+    \  \"review_status\": \"pending\"\r
+
+    }"
+order: 118000

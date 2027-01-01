@@ -1,0 +1,29 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/activity-logs
+description: ""
+url: http://localhost:5000/api/v1/activity-logs
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"user_id\": 1,\r
+
+    \    \"action_type\": \"login\",\r
+
+    \    \"entity_type\": \"user\",\r
+
+    \    \"entity_id\": 1,\r
+
+    \    \"description\": \"User logged into IDEONIX successfully.\",\r
+
+    \    \"details\": {\r
+
+    \        \"platform\": \"web\",\r
+
+    \        \"browser\": \"Chrome\"\r
+
+    \    }\r
+
+    }"
+order: 111000

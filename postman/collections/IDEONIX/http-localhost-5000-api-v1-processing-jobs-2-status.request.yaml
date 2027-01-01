@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/processing-jobs/2/status
+description: ""
+url: http://localhost:5000/api/v1/processing-jobs/2/status
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"status\": \"failed\",\r
+
+    \    \"error_message\": \"Transcript processing failed due to an invalid source.\"\r
+
+    }"
+order: 107000

@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/processing-jobs/status/pending
+description: ""
+url: http://localhost:5000/api/v1/processing-jobs/status/pending
+method: GET
+order: 103000

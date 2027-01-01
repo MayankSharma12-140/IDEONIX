@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-duplicates/status/pending
+description: ""
+url: http://localhost:5000/api/v1/content-duplicates/status/pending
+method: GET
+order: 121000

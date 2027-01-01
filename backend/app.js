@@ -20,6 +20,8 @@ import commentRoutes from "./src/routes/commentRoutes.js";
 import notificationRoutes from "./src/routes/notificationRoutes.js";
 import reportRoutes from "./src/routes/reportRoutes.js";
 import processingJobRoutes from "./src/routes/processingJobRoutes.js";
+import activityLogRoutes from "./src/routes/activityLogRoutes.js";
+import contentDuplicateRoutes from "./src/routes/contentDuplicateRoutes.js";
 
 const app = express();
 
@@ -70,6 +72,11 @@ app.use(`/api/${process.env.API_VERSION || "v1"}/comments`, commentRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/notifications`, notificationRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/reports`, reportRoutes);
 app.use(`/api/${process.env.API_VERSION || "v1"}/processing-jobs`, processingJobRoutes);
+app.use(`/api/${process.env.API_VERSION || "v1"}/activity-logs`, activityLogRoutes);
+app.use(
+    `/api/${process.env.API_VERSION || "v1"}/content-duplicates`,
+    contentDuplicateRoutes
+);
 
 app.use(notFound);
 app.use(errorHandler);

@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-duplicates
+description: ""
+url: http://localhost:5000/api/v1/content-duplicates
+method: GET
+order: 119000

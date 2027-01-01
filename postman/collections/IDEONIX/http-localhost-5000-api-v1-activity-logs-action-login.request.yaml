@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/activity-logs/action/login
+description: ""
+url: http://localhost:5000/api/v1/activity-logs/action/login
+method: GET
+order: 114000

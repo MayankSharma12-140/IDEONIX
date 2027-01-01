@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-duplicates/1/status
+description: ""
+url: http://localhost:5000/api/v1/content-duplicates/1/status
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"review_status\": \"confirmed\",\r
+
+    \  \"reviewed_by\": 1\r
+
+    }"
+order: 122000
