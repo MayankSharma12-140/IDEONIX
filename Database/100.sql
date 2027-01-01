@@ -1,0 +1,17 @@
+SELECT
+    COLUMN_NAME,
+    COLUMN_TYPE,
+    IS_NULLABLE,
+    COLUMN_KEY,
+    COLUMN_DEFAULT,
+    EXTRA
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_SCHEMA = 'ideonix'
+AND TABLE_NAME = 'content_processing_history'
+ORDER BY ORDINAL_POSITION;
+
+USE ideonix;
+
+SHOW COLUMNS FROM content_processing_history
+LIKE 'processing_type';
+

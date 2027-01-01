@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-quality-checks/1
+description: ""
+url: http://localhost:5000/api/v1/content-quality-checks/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"check_status\": \"warning\",\r
+
+    \  \"check_message\": \"Minor transcript formatting issues detected.\"\r
+
+    }"
+order: 140000

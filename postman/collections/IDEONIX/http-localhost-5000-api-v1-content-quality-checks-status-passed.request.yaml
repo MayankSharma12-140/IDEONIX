@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-quality-checks/status/passed
+description: ""
+url: http://localhost:5000/api/v1/content-quality-checks/status/passed
+method: GET
+order: 139000

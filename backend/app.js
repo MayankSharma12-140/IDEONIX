@@ -22,6 +22,8 @@ import reportRoutes from "./src/routes/reportRoutes.js";
 import processingJobRoutes from "./src/routes/processingJobRoutes.js";
 import activityLogRoutes from "./src/routes/activityLogRoutes.js";
 import contentDuplicateRoutes from "./src/routes/contentDuplicateRoutes.js";
+import contentProcessingHistoryRoutes from "./src/routes/contentProcessingHistoryRoutes.js";
+import contentQualityCheckRoutes from "./src/routes/contentQualityCheckRoutes.js";
 
 const app = express();
 
@@ -76,6 +78,14 @@ app.use(`/api/${process.env.API_VERSION || "v1"}/activity-logs`, activityLogRout
 app.use(
     `/api/${process.env.API_VERSION || "v1"}/content-duplicates`,
     contentDuplicateRoutes
+);
+app.use(
+    `/api/${process.env.API_VERSION || "v1"}/content-processing-history`,
+    contentProcessingHistoryRoutes
+);
+app.use(
+    `/api/${process.env.API_VERSION || "v1"}/content-quality-checks`,
+    contentQualityCheckRoutes
 );
 
 app.use(notFound);

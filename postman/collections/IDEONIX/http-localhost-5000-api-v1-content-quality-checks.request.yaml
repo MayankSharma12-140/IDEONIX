@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-quality-checks
+description: ""
+url: http://localhost:5000/api/v1/content-quality-checks
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"content_id\": 2,\r
+
+    \  \"check_type\": \"transcript_quality\",\r
+
+    \  \"check_status\": \"passed\",\r
+
+    \  \"check_message\": \"Transcript passed quality validation.\"\r
+
+    }"
+order: 135000

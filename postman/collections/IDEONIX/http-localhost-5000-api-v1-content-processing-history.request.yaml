@@ -1,0 +1,25 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-processing-history
+description: ""
+url: http://localhost:5000/api/v1/content-processing-history
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"content_id\": 2,\r
+
+    \  \"processing_type\": \"transcription\",\r
+
+    \  \"model_name\": \"Whisper\",\r
+
+    \  \"processing_status\": \"pending\",\r
+
+    \  \"input_tokens\": 1200,\r
+
+    \  \"output_tokens\": 800,\r
+
+    \  \"processing_duration_ms\": 2500\r
+
+    }"
+order: 126000

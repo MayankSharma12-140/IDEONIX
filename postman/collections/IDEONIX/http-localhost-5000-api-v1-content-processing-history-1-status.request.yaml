@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-processing-history/1/status
+description: ""
+url: http://localhost:5000/api/v1/content-processing-history/1/status
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"processing_status\": \"completed\",\r
+
+    \  \"error_message\": null\r
+
+    }"
+order: 131000

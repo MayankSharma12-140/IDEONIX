@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-processing-history
+description: ""
+url: http://localhost:5000/api/v1/content-processing-history
+method: GET
+order: 127000
