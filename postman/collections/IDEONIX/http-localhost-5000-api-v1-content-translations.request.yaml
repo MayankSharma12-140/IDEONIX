@@ -1,0 +1,23 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-translations
+description: ""
+url: http://localhost:5000/api/v1/content-translations
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"content_id\": 2,\r
+
+    \  \"language_code\": \"hi\",\r
+
+    \  \"translated_title\": \"लियोनेल मेसी साक्षात्कार\",\r
+
+    \  \"translated_description\": \"यह मेसी के विचारों और अनुभवों का हिंदी अनुवाद है।\",\r
+
+    \  \"translated_transcript\": \"अनुशासन और मेहनत सफलता की कुंजी हैं।\",\r
+
+    \  \"translation_status\": \"completed\"\r
+
+    }"
+order: 152000

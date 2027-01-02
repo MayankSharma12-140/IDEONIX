@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-translations/1
+description: ""
+url: http://localhost:5000/api/v1/content-translations/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"translated_title\": \"लियोनेल मेसी का विशेष साक्षात्कार\",\r
+
+    \  \"translated_description\": \"मेसी के जीवन, अनुशासन और सफलता की कहानी।\",\r
+
+    \  \"translation_status\": \"completed\"\r
+
+    }"
+order: 156000

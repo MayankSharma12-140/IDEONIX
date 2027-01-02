@@ -24,6 +24,9 @@ import activityLogRoutes from "./src/routes/activityLogRoutes.js";
 import contentDuplicateRoutes from "./src/routes/contentDuplicateRoutes.js";
 import contentProcessingHistoryRoutes from "./src/routes/contentProcessingHistoryRoutes.js";
 import contentQualityCheckRoutes from "./src/routes/contentQualityCheckRoutes.js";
+import contentSegmentRoutes from "./src/routes/contentSegmentRoutes.js";
+import contentTranslationRoutes from "./src/routes/contentTranslationRoutes.js";
+import ideaSegmentRoutes from "./src/routes/ideaSegmentRoutes.js";
 
 const app = express();
 
@@ -86,6 +89,20 @@ app.use(
 app.use(
     `/api/${process.env.API_VERSION || "v1"}/content-quality-checks`,
     contentQualityCheckRoutes
+);
+app.use(
+    `/api/${process.env.API_VERSION || "v1"}/content-segments`,
+    contentSegmentRoutes
+);
+
+app.use(
+    `/api/${process.env.API_VERSION || "v1"}/content-translations`,
+    contentTranslationRoutes
+);
+
+app.use(
+    `/api/${process.env.API_VERSION || "v1"}/idea-segments`,
+    ideaSegmentRoutes
 );
 
 app.use(notFound);

@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-segments/1
+description: ""
+url: http://localhost:5000/api/v1/content-segments/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"segment_index\": 1,\r
+
+    \  \"start_seconds\": 0.00,\r
+
+    \  \"end_seconds\": 18.50,\r
+
+    \  \"speaker_label\": \"Lionel Messi\",\r
+
+    \  \"segment_text\": \"Consistency, discipline and dedication are essential for long-term success.\"\r
+
+    }"
+order: 148000

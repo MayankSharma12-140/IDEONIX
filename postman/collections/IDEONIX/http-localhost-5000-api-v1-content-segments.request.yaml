@@ -1,0 +1,23 @@
+$kind: http-request
+name: http://localhost:5000/api/v1/content-segments
+description: ""
+url: http://localhost:5000/api/v1/content-segments
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"content_id\": 2,\r
+
+    \  \"segment_index\": 1,\r
+
+    \  \"start_seconds\": 0.00,\r
+
+    \  \"end_seconds\": 15.50,\r
+
+    \  \"speaker_label\": \"Lionel Messi\",\r
+
+    \  \"segment_text\": \"Success comes from discipline, consistency and hard work.\"\r
+
+    }"
+order: 144000
